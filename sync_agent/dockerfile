@@ -1,0 +1,9 @@
+FROM python:3.10
+
+WORKDIR /app
+ENV PYTHONUNBUFFERED=1
+COPY main.py .
+
+RUN pip install watchdog requests
+
+CMD ["python", "main.py"]

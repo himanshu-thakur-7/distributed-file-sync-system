@@ -1,0 +1,19 @@
+version: "3"
+
+services:
+
+  machine_a:
+    build: .
+    container_name: machine_a
+    environment:
+      - USER_ID=userA
+    volumes:
+      - ./machine_a_folder:/app/sync_folder
+
+  machine_b:
+    build: .
+    container_name: machine_b
+    environment:
+      - USER_ID=userB
+    volumes:
+      - ./machine_b_folder:/app/sync_folder
