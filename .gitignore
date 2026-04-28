@@ -1,2 +1,6 @@
 venv/
 localstack/
+
+# ignore local sync agent folders with machine data
+sync_agent/machine_a_folder/
+sync_agent/machine_b_folder/
